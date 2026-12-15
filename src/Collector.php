@@ -31,7 +31,6 @@ final class Collector implements CollectorInterface, \JsonSerializable
     public static function histogram(float ...$bucket): self
     {
         $self = new self(CollectorType::Histogram);
-        /** @psalm-suppress ImpurePropertyAssignment */
         $self->buckets = $bucket;
 
         return $self;
@@ -61,6 +60,9 @@ final class Collector implements CollectorInterface, \JsonSerializable
         return new self(CollectorType::Summary);
     }
 
+    /**
+     * @psalm-capabilities read-props
+     */
     #[\Override]
     #[Pure]
     public function withNamespace(string $namespace): self
@@ -71,6 +73,9 @@ final class Collector implements CollectorInterface, \JsonSerializable
         return $self;
     }
 
+    /**
+     * @psalm-capabilities read-props
+     */
     #[\Override]
     #[Pure]
     public function withSubsystem(string $subsystem): self
@@ -81,6 +86,9 @@ final class Collector implements CollectorInterface, \JsonSerializable
         return $self;
     }
 
+    /**
+     * @psalm-capabilities read-props
+     */
     #[\Override]
     #[Pure]
     public function withHelp(string $help): self
@@ -91,6 +99,9 @@ final class Collector implements CollectorInterface, \JsonSerializable
         return $self;
     }
 
+    /**
+     * @psalm-capabilities read-props
+     */
     #[\Override]
     #[Pure]
     public function withLabels(string ...$label): self
@@ -101,6 +112,9 @@ final class Collector implements CollectorInterface, \JsonSerializable
         return $self;
     }
 
+    /**
+     * @psalm-capabilities read-props
+     */
     #[\Override]
     #[Pure]
     public function toArray(): array
