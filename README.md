@@ -14,6 +14,7 @@
 
 [![Psalm Level](https://shepherd.dev/github/roadrunner-php/metrics/level.svg)](https://shepherd.dev/github/roadrunner-php/metrics)
 [![Type Coverage](https://shepherd.dev/github/roadrunner-php/metrics/coverage.svg)](https://shepherd.dev/github/roadrunner-php/metrics)
+[![Codecov](https://codecov.io/gh/roadrunner-php/metrics/branch/3.x/graph/badge.svg)](https://app.codecov.io/gh/roadrunner-php/metrics/tree/3.x)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Froadrunner-php%2Fmetrics%2F3.x)](https://dashboard.stryker-mutator.io/reports/github.com/roadrunner-php/metrics/3.x)
 
 </div>
