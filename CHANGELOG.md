@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.4.2](https://github.com/roadrunner-php/metrics/compare/3.4.1...3.4.2) (2026-12-16)
+
+
+### Documentation
+
+* add the Codecov badge ([#39](https://github.com/roadrunner-php/metrics/issues/39)) ([6bc3409](https://github.com/roadrunner-php/metrics/commit/6bc3409031acd024fac094f221a277bb4d71a2cb))
+
+
+### Code Refactoring
+
+* move Psalm to vendor-bin and upgrade to Psalm 7 ([#32](https://github.com/roadrunner-php/metrics/issues/32)) ([c6fe192](https://github.com/roadrunner-php/metrics/commit/c6fe192c71fd33710e7ece9aacd28e5133aba965))
+
 ## [3.4.1](https://github.com/roadrunner-php/metrics/compare/3.4.0...3.4.1) (2026-10-19)
 
 
