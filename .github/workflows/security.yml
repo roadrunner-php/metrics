@@ -51,7 +51,7 @@ jobs:
         run: echo "::add-matcher::${{ runner.tool_cache }}/php.json"
 
       - name: 🤖 Validate composer.json
-        run: composer validate --ansi
+        run: composer validate --ansi --strict
 
       - name: 📥 Install dependencies with composer
         uses: ramsey/composer-install@v4
